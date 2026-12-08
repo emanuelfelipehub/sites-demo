@@ -16,7 +16,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-hei
 .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:.98rem;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
 .btn-wa{background:var(--wa);color:#fff}.btn-ghost{border:1px solid var(--ink);color:var(--ink)}
-header{position:sticky;top:0;z-index:20;background:rgba(250,247,243,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
 .logo{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nav nav{display:flex;gap:1.8rem;font-size:.92rem}.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
@@ -29,7 +29,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,247,243,.88);backdro
 .hero-img{position:relative}.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px var(--r) var(--r)}
 .badge{position:absolute;left:-24px;bottom:36px;background:var(--card);padding:1rem 1.2rem;border-radius:14px;box-shadow:0 18px 40px rgba(42,36,33,.14);font-size:.85rem}
 .badge b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.9rem;line-height:1}
-.strip{background:var(--ink);color:#f3ece6}.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:28px 20px;text-align:center}
+.strip{background:var(--strip);color:var(--stripfg)}.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:28px 20px;text-align:center}
 .strip b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--acc2)}.strip span{font-size:.82rem;opacity:.8}
 section{padding:88px 0}.head{text-align:center;max-width:620px;margin:0 auto 48px}.head h2{font-size:clamp(2.1rem,4vw,3rem);margin-top:.5rem}
 .head p{color:var(--mut);margin-top:.8rem}
@@ -54,7 +54,7 @@ section{padding:88px 0}.head{text-align:center;max-width:620px;margin:0 auto 48p
 .info h4{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:1.4rem 0 .5rem}
 .hours{list-style:none}.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
 .map{border-radius:var(--r);overflow:hidden;min-height:380px;border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:380px;border:0}
-.final{background:var(--ink);color:#fff;text-align:center;border-radius:28px;padding:64px 24px;margin:0 20px}
+.final{background:var(--strip);color:var(--stripfg);border:1px solid var(--line);text-align:center;border-radius:28px;padding:64px 24px;margin:0 20px}
 .final h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin-bottom:.8rem}.final p{opacity:.75;margin-bottom:2rem}
 footer{padding:48px 0 110px;text-align:center;color:var(--mut);font-size:.85rem}footer .logo{display:block;color:var(--ink);margin-bottom:.4rem}
 .float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(31,170,89,.45)}
@@ -66,6 +66,7 @@ footer{padding:48px 0 110px;text-align:center;color:var(--mut);font-size:.85rem}
  .strip .wrap{grid-template-columns:repeat(2,1fr);row-gap:22px}.svcs{grid-template-columns:1fr}section{padding:64px 0}.rating{font-size:.8rem;gap:.45rem;padding:.5rem .85rem}.rating .stars svg{width:13px;height:13px}
  .gal{grid-template-columns:repeat(2,1fr)}.gal img:nth-child(1){grid-row:auto;aspect-ratio:1;height:auto}.reviews{padding:36px 22px}.info{padding:26px}
 }
+:root{--hdr:rgba(250,247,243,.88);--strip:#2a2421;--stripfg:#f3ece6}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="#">Studio Vivace</a>
@@ -94,11 +95,7 @@ footer{padding:48px 0 110px;text-align:center;color:var(--mut);font-size:.85rem}
 <section id="sobre" class="about"><div class="wrap">
 <img class="reveal" loading="lazy" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&q=75&auto=format&fit=crop" alt="">
 <div class="reveal"><span class="eyebrow">Sobre nós</span><h2>Cuidado de verdade, do primeiro contato ao resultado</h2>
-<ul class="feats">
-<li><i>✓</i><div><b>Atendimento personalizado</b><span>Cada cliente é avaliada para um resultado que combina com ela.</span></div></li>
-<li><i>✓</i><div><b>Higiene e segurança</b><span>Materiais higienizados e descartáveis em todos os procedimentos.</span></div></li>
-<li><i>✓</i><div><b>Agendamento fácil</b><span>Marque pelo WhatsApp em poucos segundos, sem filas.</span></div></li>
-</ul></div></div></section>
+<ul class="feats"><li><i>✓</i><div><b>Atendimento personalizado</b><span>Cada cliente é avaliada para um resultado que combina com ela.</span></div></li><li><i>✓</i><div><b>Higiene e segurança</b><span>Materiais higienizados e descartáveis em todos os procedimentos.</span></div></li><li><i>✓</i><div><b>Agendamento fácil</b><span>Marque pelo WhatsApp em poucos segundos, sem filas.</span></div></li></ul></div></div></section>
 
 <section id="galeria"><div class="wrap">
 <div class="head reveal"><span class="eyebrow">Galeria</span><h2>Nosso trabalho</h2></div>
